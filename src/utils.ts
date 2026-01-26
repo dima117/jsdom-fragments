@@ -58,6 +58,23 @@ export const castElement = <T extends Element>(ctr: new () => T, el: Element): T
 };
 
 /**
+ * Гарантирует, что заданный объект определен (не undefined), иначе генерирует ошибку. Хелпер `ensure` предназначен для использования в коде тестов
+ * @param object Проверяемое значение
+ * @param message Опциональное сообщение об ошибке
+ * @returns Возвращает проверяемый объект
+ * @example
+ * await ensure(page.findOptionalButton()).click();
+ * @category Вспомогательные функции
+ */
+export const ensure = <T>(object: T | undefined, message?: string): T => {
+    if (object === undefined) {
+        throw new Error(message ?? `Required object is not defined`);
+    }
+
+    return object;
+}
+
+/**
  * Проверяет, находится ли заданный элемент в документе
  * @param el Элемент, который нужно проверить
  * @returns Возвращает `true`, если элемент находится внутри документа
