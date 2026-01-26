@@ -4,7 +4,7 @@
 
 ### BaseFragment
 
-Defined in: [BaseFragment.ts:24](https://github.com/dima117/jsdom-fragments/blob/b7b7280615b5852e45a336336864902ae822db0b/src/BaseFragment.ts#L24)
+Defined in: [BaseFragment.ts:24](https://github.com/dima117/jsdom-fragments/blob/961605e9ede5fd1be596a82fc57dd6108ef9d121/src/BaseFragment.ts#L24)
 
 Базовый класс для фрагментов страниц. Предоставляет публичный API для базовых действий над элементами страниц (например, получение текста или клик по элементу), а также API для унаследованных классов, расширяющих поведение BaseFragment
 
@@ -16,7 +16,7 @@ Defined in: [BaseFragment.ts:24](https://github.com/dima117/jsdom-fragments/blob
 new BaseFragment(container): BaseFragment;
 ```
 
-Defined in: [BaseFragment.ts:38](https://github.com/dima117/jsdom-fragments/blob/b7b7280615b5852e45a336336864902ae822db0b/src/BaseFragment.ts#L38)
+Defined in: [BaseFragment.ts:38](https://github.com/dima117/jsdom-fragments/blob/961605e9ede5fd1be596a82fc57dd6108ef9d121/src/BaseFragment.ts#L38)
 
 Создает экземпляр фрагмента
 
@@ -38,7 +38,7 @@ Defined in: [BaseFragment.ts:38](https://github.com/dima117/jsdom-fragments/blob
 protected _container: Element;
 ```
 
-Defined in: [BaseFragment.ts:25](https://github.com/dima117/jsdom-fragments/blob/b7b7280615b5852e45a336336864902ae822db0b/src/BaseFragment.ts#L25)
+Defined in: [BaseFragment.ts:25](https://github.com/dima117/jsdom-fragments/blob/961605e9ede5fd1be596a82fc57dd6108ef9d121/src/BaseFragment.ts#L25)
 
 #### Accessors
 
@@ -50,7 +50,7 @@ Defined in: [BaseFragment.ts:25](https://github.com/dima117/jsdom-fragments/blob
 get container(): Element;
 ```
 
-Defined in: [BaseFragment.ts:30](https://github.com/dima117/jsdom-fragments/blob/b7b7280615b5852e45a336336864902ae822db0b/src/BaseFragment.ts#L30)
+Defined in: [BaseFragment.ts:30](https://github.com/dima117/jsdom-fragments/blob/961605e9ede5fd1be596a82fc57dd6108ef9d121/src/BaseFragment.ts#L30)
 
 Корневой элемент
 
@@ -66,7 +66,7 @@ Defined in: [BaseFragment.ts:30](https://github.com/dima117/jsdom-fragments/blob
 get text(): string;
 ```
 
-Defined in: [BaseFragment.ts:170](https://github.com/dima117/jsdom-fragments/blob/b7b7280615b5852e45a336336864902ae822db0b/src/BaseFragment.ts#L170)
+Defined in: [BaseFragment.ts:170](https://github.com/dima117/jsdom-fragments/blob/961605e9ede5fd1be596a82fc57dd6108ef9d121/src/BaseFragment.ts#L170)
 
 Получить текст из контейнера текущего фрагмента, нормализованный с помощью [normalizeText](#normalizetext)
 
@@ -86,7 +86,7 @@ Defined in: [BaseFragment.ts:170](https://github.com/dima117/jsdom-fragments/blo
 click(): Promise<void>;
 ```
 
-Defined in: [BaseFragment.ts:179](https://github.com/dima117/jsdom-fragments/blob/b7b7280615b5852e45a336336864902ae822db0b/src/BaseFragment.ts#L179)
+Defined in: [BaseFragment.ts:179](https://github.com/dima117/jsdom-fragments/blob/961605e9ede5fd1be596a82fc57dd6108ef9d121/src/BaseFragment.ts#L179)
 
 Кликнуть по контейнеру текущего фрагмента
 
@@ -106,7 +106,7 @@ Defined in: [BaseFragment.ts:179](https://github.com/dima117/jsdom-fragments/blo
 protected getElement(selector): Element;
 ```
 
-Defined in: [BaseFragment.ts:47](https://github.com/dima117/jsdom-fragments/blob/b7b7280615b5852e45a336336864902ae822db0b/src/BaseFragment.ts#L47)
+Defined in: [BaseFragment.ts:47](https://github.com/dima117/jsdom-fragments/blob/961605e9ede5fd1be596a82fc57dd6108ef9d121/src/BaseFragment.ts#L47)
 
 Получить вложенный элемент
 
@@ -128,7 +128,7 @@ Defined in: [BaseFragment.ts:47](https://github.com/dima117/jsdom-fragments/blob
 protected getTypedElement<T>(ctr, selector): T;
 ```
 
-Defined in: [BaseFragment.ts:58](https://github.com/dima117/jsdom-fragments/blob/b7b7280615b5852e45a336336864902ae822db0b/src/BaseFragment.ts#L58)
+Defined in: [BaseFragment.ts:58](https://github.com/dima117/jsdom-fragments/blob/961605e9ede5fd1be596a82fc57dd6108ef9d121/src/BaseFragment.ts#L58)
 
 Получить вложенный элемент заданного типа
 
@@ -157,7 +157,7 @@ Defined in: [BaseFragment.ts:58](https://github.com/dima117/jsdom-fragments/blob
 protected findElement(selector): undefined | Element;
 ```
 
-Defined in: [BaseFragment.ts:67](https://github.com/dima117/jsdom-fragments/blob/b7b7280615b5852e45a336336864902ae822db0b/src/BaseFragment.ts#L67)
+Defined in: [BaseFragment.ts:67](https://github.com/dima117/jsdom-fragments/blob/961605e9ede5fd1be596a82fc57dd6108ef9d121/src/BaseFragment.ts#L67)
 
 Найти опциональный вложенный элемент. Если элемент не найден, то возвращает `undefined`
 
@@ -179,7 +179,7 @@ Defined in: [BaseFragment.ts:67](https://github.com/dima117/jsdom-fragments/blob
 protected findTypedElement<T>(ctr, selector): undefined | T;
 ```
 
-Defined in: [BaseFragment.ts:78](https://github.com/dima117/jsdom-fragments/blob/b7b7280615b5852e45a336336864902ae822db0b/src/BaseFragment.ts#L78)
+Defined in: [BaseFragment.ts:78](https://github.com/dima117/jsdom-fragments/blob/961605e9ede5fd1be596a82fc57dd6108ef9d121/src/BaseFragment.ts#L78)
 
 Найти опциональный вложенный элемент заданного типа. Если элемент не найден, то вернуть `undefined`
 
@@ -208,7 +208,7 @@ Defined in: [BaseFragment.ts:78](https://github.com/dima117/jsdom-fragments/blob
 protected has(selector): boolean;
 ```
 
-Defined in: [BaseFragment.ts:90](https://github.com/dima117/jsdom-fragments/blob/b7b7280615b5852e45a336336864902ae822db0b/src/BaseFragment.ts#L90)
+Defined in: [BaseFragment.ts:90](https://github.com/dima117/jsdom-fragments/blob/961605e9ede5fd1be596a82fc57dd6108ef9d121/src/BaseFragment.ts#L90)
 
 Проверить, существует ли вложенный элемент, соответствующий заданному селектору
 
@@ -230,7 +230,7 @@ Defined in: [BaseFragment.ts:90](https://github.com/dima117/jsdom-fragments/blob
 protected get<T>(ctr, selector): T;
 ```
 
-Defined in: [BaseFragment.ts:107](https://github.com/dima117/jsdom-fragments/blob/b7b7280615b5852e45a336336864902ae822db0b/src/BaseFragment.ts#L107)
+Defined in: [BaseFragment.ts:107](https://github.com/dima117/jsdom-fragments/blob/961605e9ede5fd1be596a82fc57dd6108ef9d121/src/BaseFragment.ts#L107)
 
 Получить фрагмент заданного типа для существующего вложенного элемента
 
@@ -269,7 +269,7 @@ class FormFragment extends BaseFragment {
 protected find<T>(ctr, selector): undefined | T;
 ```
 
-Defined in: [BaseFragment.ts:125](https://github.com/dima117/jsdom-fragments/blob/b7b7280615b5852e45a336336864902ae822db0b/src/BaseFragment.ts#L125)
+Defined in: [BaseFragment.ts:125](https://github.com/dima117/jsdom-fragments/blob/961605e9ede5fd1be596a82fc57dd6108ef9d121/src/BaseFragment.ts#L125)
 
 Получить фрагмент заданного типа для опционального вложенного элемента. Если заданный элемент не найден, то будет возвращен `undefined`
 
@@ -308,7 +308,7 @@ class ListItemFragment extends BaseFragment {
 protected getAll<T>(ctr, selector): T[];
 ```
 
-Defined in: [BaseFragment.ts:146](https://github.com/dima117/jsdom-fragments/blob/b7b7280615b5852e45a336336864902ae822db0b/src/BaseFragment.ts#L146)
+Defined in: [BaseFragment.ts:146](https://github.com/dima117/jsdom-fragments/blob/961605e9ede5fd1be596a82fc57dd6108ef9d121/src/BaseFragment.ts#L146)
 
 Получить фрагменты заданного типа для всех элементов, соответствующих заданному селектору
 
@@ -347,7 +347,7 @@ class TableFragment extends BaseFragment {
 protected textFromSelector(selector): string;
 ```
 
-Defined in: [BaseFragment.ts:161](https://github.com/dima117/jsdom-fragments/blob/b7b7280615b5852e45a336336864902ae822db0b/src/BaseFragment.ts#L161)
+Defined in: [BaseFragment.ts:161](https://github.com/dima117/jsdom-fragments/blob/961605e9ede5fd1be596a82fc57dd6108ef9d121/src/BaseFragment.ts#L161)
 
 Получить текст вложенного элемента
 
@@ -381,7 +381,7 @@ class MyPageFragment extends BaseFragment {
 type FragmentConstructor<T> = (container) => T;
 ```
 
-Defined in: [BaseFragment.ts:18](https://github.com/dima117/jsdom-fragments/blob/b7b7280615b5852e45a336336864902ae822db0b/src/BaseFragment.ts#L18)
+Defined in: [BaseFragment.ts:18](https://github.com/dima117/jsdom-fragments/blob/961605e9ede5fd1be596a82fc57dd6108ef9d121/src/BaseFragment.ts#L18)
 
 Тип функции-конструктора фрагмента (экземпляра класса, унаследованного от [BaseFragment](#basefragment))
 
@@ -411,7 +411,7 @@ Defined in: [BaseFragment.ts:18](https://github.com/dima117/jsdom-fragments/blob
 function getAllElements(selector, container): Element[];
 ```
 
-Defined in: [queries.ts:10](https://github.com/dima117/jsdom-fragments/blob/b7b7280615b5852e45a336336864902ae822db0b/src/queries.ts#L10)
+Defined in: [queries.ts:10](https://github.com/dima117/jsdom-fragments/blob/961605e9ede5fd1be596a82fc57dd6108ef9d121/src/queries.ts#L10)
 
 Получить все элементы, соответствующие заданному селектору
 
@@ -436,7 +436,7 @@ Defined in: [queries.ts:10](https://github.com/dima117/jsdom-fragments/blob/b7b7
 function getElement(selector, container): Element;
 ```
 
-Defined in: [queries.ts:21](https://github.com/dima117/jsdom-fragments/blob/b7b7280615b5852e45a336336864902ae822db0b/src/queries.ts#L21)
+Defined in: [queries.ts:21](https://github.com/dima117/jsdom-fragments/blob/961605e9ede5fd1be596a82fc57dd6108ef9d121/src/queries.ts#L21)
 
 Получить элемент, соответствующий заданному селектору. Если элемент не найден, то будет ошибка
 
@@ -461,7 +461,7 @@ Defined in: [queries.ts:21](https://github.com/dima117/jsdom-fragments/blob/b7b7
 function getElementGlobally(selector): Element;
 ```
 
-Defined in: [queries.ts:36](https://github.com/dima117/jsdom-fragments/blob/b7b7280615b5852e45a336336864902ae822db0b/src/queries.ts#L36)
+Defined in: [queries.ts:36](https://github.com/dima117/jsdom-fragments/blob/961605e9ede5fd1be596a82fc57dd6108ef9d121/src/queries.ts#L36)
 
 Получить элемент, соответствующий заданному селектору. Работает аналогично функции [getElement](#getelement-2) с контейнером `document.body`
 
@@ -488,7 +488,7 @@ function getTypedElement<T>(
    container): T;
 ```
 
-Defined in: [queries.ts:52](https://github.com/dima117/jsdom-fragments/blob/b7b7280615b5852e45a336336864902ae822db0b/src/queries.ts#L52)
+Defined in: [queries.ts:52](https://github.com/dima117/jsdom-fragments/blob/961605e9ede5fd1be596a82fc57dd6108ef9d121/src/queries.ts#L52)
 
 Получить элемент заданного типа. Если элемент не найден в заданном контейнере или он не относится к заданному типу, то будет сгенерирована ошибка
 
@@ -530,7 +530,7 @@ function findElement(
    text?): undefined | Element;
 ```
 
-Defined in: [queries.ts:70](https://github.com/dima117/jsdom-fragments/blob/b7b7280615b5852e45a336336864902ae822db0b/src/queries.ts#L70)
+Defined in: [queries.ts:70](https://github.com/dima117/jsdom-fragments/blob/961605e9ede5fd1be596a82fc57dd6108ef9d121/src/queries.ts#L70)
 
 Найти опциональный элемент внутри заданного контейнера. Если элемент не найден, то вернуть `undefined`
 
@@ -556,7 +556,7 @@ Defined in: [queries.ts:70](https://github.com/dima117/jsdom-fragments/blob/b7b7
 function findElementGlobally(selector, text?): undefined | Element;
 ```
 
-Defined in: [queries.ts:95](https://github.com/dima117/jsdom-fragments/blob/b7b7280615b5852e45a336336864902ae822db0b/src/queries.ts#L95)
+Defined in: [queries.ts:95](https://github.com/dima117/jsdom-fragments/blob/961605e9ede5fd1be596a82fc57dd6108ef9d121/src/queries.ts#L95)
 
 Найти опциональный элемент на странице. Если элемент не найден, то вернуть `undefined`
 
@@ -584,7 +584,7 @@ function findTypedElement<T>(
    container): undefined | T;
 ```
 
-Defined in: [queries.ts:113](https://github.com/dima117/jsdom-fragments/blob/b7b7280615b5852e45a336336864902ae822db0b/src/queries.ts#L113)
+Defined in: [queries.ts:113](https://github.com/dima117/jsdom-fragments/blob/961605e9ede5fd1be596a82fc57dd6108ef9d121/src/queries.ts#L113)
 
 Найти опциональный элемент заданного типа. Если элемент не найден, то вернуть `undefined`
 
@@ -628,7 +628,7 @@ function waitForElement(
 options?): Promise<Element>;
 ```
 
-Defined in: [wait.ts:15](https://github.com/dima117/jsdom-fragments/blob/b7b7280615b5852e45a336336864902ae822db0b/src/wait.ts#L15)
+Defined in: [wait.ts:15](https://github.com/dima117/jsdom-fragments/blob/961605e9ede5fd1be596a82fc57dd6108ef9d121/src/wait.ts#L15)
 
 Дождаться появляния заданного DOM элемента. Внутри используется хелпер [waitFor](https://testing-library.com/docs/dom-testing-library/api-async/#waitfor) из библиотеки Testing Library, который в течение заданного времени с заданным интервалом проверяет выполнение условия (наличие заданного элемента). Если элемент не появится в течение заданного времени, то будет сгенерировано исключение.
 
@@ -664,7 +664,7 @@ function waitForFragment<T>(
 options?): Promise<T>;
 ```
 
-Defined in: [wait.ts:39](https://github.com/dima117/jsdom-fragments/blob/b7b7280615b5852e45a336336864902ae822db0b/src/wait.ts#L39)
+Defined in: [wait.ts:39](https://github.com/dima117/jsdom-fragments/blob/961605e9ede5fd1be596a82fc57dd6108ef9d121/src/wait.ts#L39)
 
 Дождаться появляния DOM элемента и создать на его основе фрагмент базового типа. Работает аналогично [waitForElement](#waitforelement).
 
@@ -707,7 +707,7 @@ const button: ButtonFragment = await waitForFragment(ButtonFragment, '.SaveButto
 function normalizeText(text): string;
 ```
 
-Defined in: [utils.ts:10](https://github.com/dima117/jsdom-fragments/blob/b7b7280615b5852e45a336336864902ae822db0b/src/utils.ts#L10)
+Defined in: [utils.ts:10](https://github.com/dima117/jsdom-fragments/blob/961605e9ede5fd1be596a82fc57dd6108ef9d121/src/utils.ts#L10)
 
 Нормализует заданный текст:
 - преобразует `null` и `undefined` в пустую строку
@@ -734,7 +734,7 @@ Defined in: [utils.ts:10](https://github.com/dima117/jsdom-fragments/blob/b7b728
 function getText(el): string;
 ```
 
-Defined in: [utils.ts:20](https://github.com/dima117/jsdom-fragments/blob/b7b7280615b5852e45a336336864902ae822db0b/src/utils.ts#L20)
+Defined in: [utils.ts:20](https://github.com/dima117/jsdom-fragments/blob/961605e9ede5fd1be596a82fc57dd6108ef9d121/src/utils.ts#L20)
 
 Возвращает нормализованный текст элемента
 
@@ -758,7 +758,7 @@ Defined in: [utils.ts:20](https://github.com/dima117/jsdom-fragments/blob/b7b728
 function compareString(input, expected): boolean;
 ```
 
-Defined in: [utils.ts:31](https://github.com/dima117/jsdom-fragments/blob/b7b7280615b5852e45a336336864902ae822db0b/src/utils.ts#L31)
+Defined in: [utils.ts:31](https://github.com/dima117/jsdom-fragments/blob/961605e9ede5fd1be596a82fc57dd6108ef9d121/src/utils.ts#L31)
 
 Сравнивает строку с другой строкой или регулярным выражением, предварительно нормализовав её с помощью [normalizeText](#normalizetext)
 
@@ -783,7 +783,7 @@ Defined in: [utils.ts:31](https://github.com/dima117/jsdom-fragments/blob/b7b728
 function castElement<T>(ctr, el): T;
 ```
 
-Defined in: [utils.ts:52](https://github.com/dima117/jsdom-fragments/blob/b7b7280615b5852e45a336336864902ae822db0b/src/utils.ts#L52)
+Defined in: [utils.ts:52](https://github.com/dima117/jsdom-fragments/blob/961605e9ede5fd1be596a82fc57dd6108ef9d121/src/utils.ts#L52)
 
 Приводит элемент типа `Element` к заданному конкретному типу
 
@@ -816,13 +816,50 @@ console.log(input.value)
 
 ***
 
+### ensure()
+
+```ts
+function ensure<T>(object, message?): T;
+```
+
+Defined in: [utils.ts:69](https://github.com/dima117/jsdom-fragments/blob/961605e9ede5fd1be596a82fc57dd6108ef9d121/src/utils.ts#L69)
+
+Гарантирует, что заданный объект определен (не undefined), иначе генерирует ошибку. Хелпер `ensure` предназначен для использования в коде тестов
+
+#### Type Parameters
+
+| Type Parameter |
+| ------ |
+| `T` |
+
+#### Parameters
+
+| Parameter | Type | Description |
+| ------ | ------ | ------ |
+| `object` | `undefined` \| `T` | Проверяемое значение |
+| `message?` | `string` | Опциональное сообщение об ошибке |
+
+#### Returns
+
+`T`
+
+Возвращает проверяемый объект
+
+#### Example
+
+```ts
+await ensure(page.findOptionalButton()).click();
+```
+
+***
+
 ### elementIsInTheDocument()
 
 ```ts
 function elementIsInTheDocument(el): boolean;
 ```
 
-Defined in: [utils.ts:68](https://github.com/dima117/jsdom-fragments/blob/b7b7280615b5852e45a336336864902ae822db0b/src/utils.ts#L68)
+Defined in: [utils.ts:85](https://github.com/dima117/jsdom-fragments/blob/961605e9ede5fd1be596a82fc57dd6108ef9d121/src/utils.ts#L85)
 
 Проверяет, находится ли заданный элемент в документе
 

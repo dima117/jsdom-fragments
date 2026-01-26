@@ -1,4 +1,5 @@
-import { normalizeText } from './utils';
+import { describe } from 'node:test';
+import { ensure, normalizeText } from './utils';
 
 describe('Вспомогательные функции', () => {
     describe('normalizeText', () => {
@@ -24,6 +25,28 @@ describe('Вспомогательные функции', () => {
             const result = normalizeText(' test 1\n\n\n');
 
             expect(result).toBe('test 1');
+        });
+    });
+
+    describe('ensure', () => {
+        test('возвращает исходный объект', () => {
+            const result = ensure(123);
+
+            expect(result).toBe(123);
+        });
+
+        test('если передан null, возвращает null', () => {
+            const result = ensure(null);
+
+            expect(result).toBeNull();
+        });
+
+        test('если передан undefined, генерирует ошибку', () => {
+            expect(() => ensure(undefined)).toThrow('Required object is not defined')
+        });
+
+        test('если передан текст ошибки, то он используется для генерации ошибки', () => {
+            expect(() => ensure(undefined, 'example error message')).toThrow('example error message')
         });
     });
 });
