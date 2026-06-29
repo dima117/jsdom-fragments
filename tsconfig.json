@@ -6,6 +6,7 @@
         "module": "commonjs",
         "outDir": "./dist",
         "rootDir": "./src",
+        "types": ["vitest/globals"],
         "declaration": true,
         "importHelpers": true,
         "esModuleInterop": true,
