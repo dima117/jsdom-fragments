@@ -92,13 +92,13 @@ await button.hover();
 
 ``` ts
 class TodoItemFragment extends BaseFragment {
-    removeButton(): ButtonFragment {
+    get removeButton(): ButtonFragment {
         return this.get(ButtonFragment, '.btn-remove')
     }
 }
 
 class TodoListFragment extends BaseFragment {
-    items(): TodoItemFragment[] {
+    get items(): TodoItemFragment[] {
         return this.getAll(TodoItemFragment, '.todo-item')
     }
 
