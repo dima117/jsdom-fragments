@@ -54,7 +54,7 @@ export const castElement = <T extends Element>(ctr: new () => T, el: Element): T
         return el as T;
     }
 
-    throw new Error(`element is ${el} but ${ctr} expected`);
+    throw new Error(`element is ${el.constructor.name} but ${ctr.name} expected`);
 };
 
 /**
